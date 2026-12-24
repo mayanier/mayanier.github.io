@@ -1,0 +1,774 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>地下秘密研究所_深层实验室探访_神秘科研基地</title>
+<meta name="description" content="地下秘密研究所品牌官网，介绍深层实验室探访、神秘科研基地、地下实验设施与科研团队，提供参观预约与科普资讯。">
+<meta name="keywords" content="地下秘密研究所,深层实验室,神秘科研基地,地下实验设施">
+<link rel="canonical" href="https://www.dixia-yanjiusuo.example/">
+<meta property="og:title" content="地下秘密研究所_深层实验室探访_神秘科研基地">
+<meta property="og:description" content="地下秘密研究所品牌官网，介绍深层实验室探访、神秘科研基地与地下实验设施，提供参观预约与科普资讯。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f78;
+  --brand-2:#2e9aa6;
+  --brand-dark:#0f3b41;
+  --accent:#e0a33e;
+  --ink:#182226;
+  --ink-2:#41525a;
+  --line:#d7e3e5;
+  --bg:#f3f8f8;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(15,59,65,.08);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1vw + 12px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;font-weight:700;letter-spacing:.01em}
+h2{font-size:clamp(1.35rem,2.4vw,2rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.3rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+.section{padding:clamp(48px,7vw,96px) 0}
+.section-head{max-width:760px;margin-bottom:clamp(24px,3vw,40px)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand-2);font-weight:700;margin-bottom:10px;
+}
+.lead{color:var(--ink-2)}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;
+  border:1px solid var(--brand);background:var(--brand);color:#fff;font-weight:600;
+  cursor:pointer;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+  font-size:.95rem;
+}
+.btn:hover{background:var(--brand-dark);border-color:var(--brand-dark);text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px rgba(31,111,120,.25)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn.ghost{background:transparent;color:var(--brand-dark)}
+.btn.ghost:hover{background:rgba(31,111,120,.08)}
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(243,248,248,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{font-size:1.15rem;font-weight:800;color:var(--brand-dark);letter-spacing:.04em;display:flex;align-items:center;gap:8px}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid var(--line);border-radius:10px;
+  padding:8px 12px;font-size:1rem;cursor:pointer;color:var(--brand-dark);
+}
+.nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.nav a{
+  padding:8px 12px;border-radius:10px;font-size:.92rem;color:var(--ink-2);font-weight:600;
+  transition:background .18s,color .18s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(31,111,120,.1);color:var(--brand-dark);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(56px,9vw,120px) 0 clamp(48px,7vw,96px);
+  background:linear-gradient(160deg,#0f3b41 0%,#1f6f78 58%,#2e9aa6 100%);
+  color:#eaf6f6;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% auto;width:52vw;height:52vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,163,62,.28),transparent 62%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.2rem);color:#fff;margin-bottom:.4em}
+.hero .lead{color:#cfe9eb;font-size:clamp(1rem,1.3vw,1.12rem);max-width:34em}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.hero .btn{background:var(--accent);border-color:var(--accent);color:#20180a}
+.hero .btn:hover{background:#f0b858;border-color:#f0b858}
+.hero .btn.ghost{background:transparent;color:#eaf6f6;border-color:rgba(234,246,246,.5)}
+.hero .btn.ghost:hover{background:rgba(234,246,246,.12)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(234,246,246,.25);
+  box-shadow:0 24px 60px rgba(0,0,0,.35);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:flex;gap:clamp(16px,3vw,40px);margin-top:30px;flex-wrap:wrap}
+.stat b{display:block;font-size:clamp(1.4rem,2.6vw,2rem);color:var(--accent)}
+.stat span{font-size:.85rem;color:#bcdde0}
+/* Facts strip */
+.facts{background:var(--card);border-bottom:1px solid var(--line)}
+.facts-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,2vw,28px);padding:clamp(24px,3vw,40px) 0}
+.fact h3{font-size:1rem;color:var(--brand-dark);margin-bottom:4px}
+.fact p{font-size:.88rem;color:var(--ink-2);margin:0}
+/* Grids & cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2.2vw,28px)}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(18px,2.2vw,28px)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(15,59,65,.14)}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:clamp(16px,1.8vw,22px);flex:1;display:flex;flex-direction:column}
+.card-body h3{margin-bottom:8px;color:var(--brand-dark)}
+.card-body p{font-size:.92rem;color:var(--ink-2);margin-bottom:12px}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-dark);
+  background:rgba(46,154,166,.14);padding:3px 10px;border-radius:999px;margin-bottom:10px;
+}
+.card-foot{display:flex;align-items:center;gap:10px;margin-top:auto;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;
+  font-size:.8rem;cursor:pointer;color:var(--ink-2);transition:all .16s ease;font-weight:600;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand-dark)}
+.mini-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+/* Filter */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px;align-items:center}
+.filters .label{font-size:.85rem;color:var(--ink-2);font-weight:600;margin-right:4px}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 16px;
+  font-size:.85rem;cursor:pointer;color:var(--ink-2);font-weight:600;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-dark)}
+.chip.active{background:var(--brand-dark);border-color:var(--brand-dark);color:#fff}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.search-box{
+  display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;
+  padding:6px 8px 6px 16px;background:#fff;min-width:240px;flex:1;
+}
+.search-box input{border:0;outline:0;font-size:.9rem;flex:1;background:transparent;color:var(--ink);min-width:0}
+.search-box input::placeholder{color:#8aa0a7}
+.search-box .go{background:var(--brand-2);color:#fff;border:0;border-radius:999px;padding:7px 16px;cursor:pointer;font-size:.82rem;font-weight:700}
+.empty{grid-column:1/-1;text-align:center;padding:40px 10px;color:var(--ink-2)}
+/* Feature block */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}
+.split.reverse .split-media{order:2}
+.split-media img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.check-list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.check-list li{position:relative;padding-left:26px;font-size:.94rem;color:var(--ink-2)}
+.check-list li::before{
+  content:"◆";position:absolute;left:0;top:0;color:var(--brand-2);font-size:.78rem;
+}
+/* Timeline */
+.timeline{position:relative;padding-left:26px;margin-top:10px}
+.timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline-item{position:relative;padding:0 0 22px 8px}
+.timeline-item::before{
+  content:"";position:absolute;left:-22px;top:8px;width:10px;height:10px;border-radius:50%;
+  background:var(--brand-2);border:2px solid #fff;box-shadow:0 0 0 2px rgba(46,154,166,.3);
+}
+.timeline-item b{color:var(--brand-dark)}
+.timeline-item p{font-size:.9rem;color:var(--ink-2);margin:4px 0 0}
+/* FAQ */
+.faq{display:grid;gap:12px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:16px 18px;
+  font-size:.98rem;font-weight:700;color:var(--brand-dark);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:12px;
+}
+.faq-q:hover{background:rgba(46,154,166,.06)}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .plus{font-size:1.15rem;color:var(--brand-2);transition:transform .2s ease;flex:none}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 18px 16px;margin:0;font-size:.9rem;color:var(--ink-2)}
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#0f3b41,#1f6f78);color:#eaf6f6;border-radius:22px;
+  padding:clamp(28px,4vw,56px);display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(20px,3vw,48px);
+  align-items:center;overflow:hidden;position:relative;
+}
+.cta h2{color:#fff}
+.cta p{color:#c8e6e8;margin-bottom:0}
+.cta-form{display:grid;gap:12px}
+.cta-form input,.cta-form select{
+  width:100%;padding:12px 14px;border-radius:10px;border:1px solid rgba(234,246,246,.35);
+  background:rgba(255,255,255,.08);color:#fff;font-size:.92rem;
+}
+.cta-form input::placeholder{color:#a9cdd0}
+.cta-form input:focus,.cta-form select:focus{outline:2px solid var(--accent);outline-offset:1px}
+.cta-form button{background:var(--accent);color:#22190a;border:0;border-radius:10px;padding:12px;font-weight:800;cursor:pointer;font-size:.95rem}
+.cta-form button:hover{background:#f0b858}
+.form-note{font-size:.8rem;color:#a9cdd0;min-height:1.2em}
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:12px 20px;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:99;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* Footer */
+.site-footer{background:#0c2f34;color:#b6d5d8;padding:clamp(36px,5vw,64px) 0 24px;margin-top:clamp(40px,6vw,80px)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(20px,3vw,40px)}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 12px}
+.site-footer a{color:#b6d5d8;font-size:.88rem;display:block;padding:4px 0}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.88rem}
+.copyright{border-top:1px solid rgba(182,213,216,.2);margin-top:28px;padding-top:18px;font-size:.8rem;color:#8fb3b7;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.back-top{
+  position:fixed;right:20px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(15,59,65,.3);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .facts-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:6px}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#f3f8f8;
+    border-bottom:1px solid var(--line);padding:12px 4vw 18px;flex-direction:column;align-items:stretch;
+    box-shadow:0 14px 28px rgba(15,59,65,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:11px 14px}
+  .grid-3,.grid-2,.split{grid-template-columns:1fr}
+  .split.reverse .split-media{order:0}
+  .facts-grid{grid-template-columns:1fr 1fr;gap:18px}
+  .hero-stats{gap:18px}
+  .filters{align-items:stretch}
+  .search-box{min-width:0;width:100%}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:480px){
+  .facts-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .btn{padding:11px 18px;font-size:.9rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"地下秘密研究所",
+  "description":"地下秘密研究所是专注于深层实验室、地下实验设施与神秘科研基地的品牌官网，提供科研探访与科普资讯。",
+  "url":"https://www.dixia-yanjiusuo.example/",
+  "logo":"https://www.dixia-yanjiusuo.example/logo.png",
+  "sameAs":["https://www.dixia-yanjiusuo.example/about"],
+  "address":{"@type":"PostalAddress","addressCountry":"CN"},
+  "foundingDate":"2016"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"地下秘密研究所",
+  "url":"https://www.dixia-yanjiusuo.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.dixia-yanjiusuo.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <div class="logo"><span class="dot"></span>地下秘密研究所</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="打开导航菜单">☰ 菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#intro" class="active">关于我们</a>
+      <a href="#facilities">核心设施</a>
+      <a href="#projects">科研项目</a>
+      <a href="#team">科研团队</a>
+      <a href="#news">动态资讯</a>
+      <a href="#visit">探访预约</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Deep Research Underground</span>
+        <h1>地下秘密研究所</h1>
+        <p class="lead">在岩层之下构筑静谧的科研空间。地下秘密研究所依托深层实验室与地下实验设施，开展声学、材料、地质与生态方向的严谨研究，向公众开放有限度的探访与科普。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#visit">预约探访</a>
+          <a class="btn ghost" href="#facilities">查看核心设施</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>−180m</b><span>主实验层深度</span></div>
+          <div class="stat"><b>26</b><span>在研课题</span></div>
+          <div class="stat"><b>360°</b><span>岩石屏蔽环境</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=1200&q=70" alt="地下秘密研究所深层实验室的科研人员正在检查精密仪器" loading="eager" width="1200" height="900">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Facts -->
+  <section class="facts" aria-label="机构概览">
+    <div class="container facts-grid">
+      <div class="fact"><h3>恒温恒湿</h3><p>地下秘密研究所岩层环境常年保持稳定的温湿度，为精密测量提供天然条件。</p></div>
+      <div class="fact"><h3>低本底噪声</h3><p>深层实验室远离地表震动与电磁干扰，适合声学与微弱信号研究。</p></div>
+      <div class="fact"><h3>闭环安全</h3><p>独立通风、双回路供电与分级门禁，保障地下实验设施连续运行。</p></div>
+      <div class="fact"><h3>开放科普</h3><p>每月开放固定探访时段，公众可了解神秘科研基地的真实工作方式。</p></div>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section class="section" id="intro">
+    <div class="container split">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=1200&q=70" alt="地下秘密研究所通往深层实验室的岩石隧道入口" loading="lazy" width="1200" height="900">
+      </div>
+      <div>
+        <span class="eyebrow">About the Institute</span>
+        <h2>为什么把实验室建在地下</h2>
+        <p class="lead">地表之上，光线与噪声不断变化；岩层之下，时间仿佛被拉平。地下秘密研究所选址于稳定的岩体内部，利用天然屏蔽与恒定的环境参数，为长期观测提供可复现条件。</p>
+        <p>研究所自2016年启用以来，围绕“深层实验室”这一核心定位，逐步形成地下实验设施、样本分析区与数据观察区三大组团。我们相信，神秘科研基地的价值不在于神秘，而在于把难以解释的现象变成可以被测量、被记录、被验证的数据。</p>
+        <ul class="check-list">
+          <li>独立岩层屏蔽，减少地表振动对测量的影响</li>
+          <li>分段式空气处理系统，维持稳定的颗粒物水平</li>
+          <li>样本从采集到入库全程编号，轨迹可追溯</li>
+          <li>定期邀请公众参与探访，推动科研透明化</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Facilities -->
+  <section class="section" id="facilities" style="background:#eaf3f4">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Core Facilities</span>
+        <h2>地下秘密研究所核心设施</h2>
+        <p class="lead">三处主要设施分布在不同的深度层位，彼此以独立通道连接，构成完整的地下实验设施体系。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=70" alt="地下秘密研究所声学屏蔽实验舱内部结构" loading="lazy" width="900" height="600">
+          <div class="card-body">
+            <span class="tag">声学</span>
+            <h3>声学屏蔽实验舱</h3>
+            <p>位于主实验层的独立舱体，用于低噪声环境下的材料振动测试与微弱声信号采集，舱壁采用复合阻尼结构。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=70" alt="科研人员在地下秘密研究所样本分析区操作显微设备" loading="lazy" width="900" height="600">
+          <div class="card-body">
+            <span class="tag">样本</span>
+            <h3>样本分析区</h3>
+            <p>承担岩芯、水样与微生物样本的预处理与初检，配套低温存储与洁净操作台，确保深层实验室数据的稳定来源。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=70" alt="地下秘密研究所数据观察区的多屏幕监测系统" loading="lazy" width="900" height="600">
+          <div class="card-body">
+            <span class="tag">数据</span>
+            <h3>数据观察区</h3>
+            <p>汇聚各节点长期监测数据，进行时序对比与异常识别，为科研团队提供可回溯的原始记录与可视化看板。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Research Projects</span>
+        <h2>在研课题与方向</h2>
+        <p class="lead">可按类别筛选，或输入关键词检索地下秘密研究所公开的课题条目。点击收藏可记录你关注的课题。</p>
+      </div>
+
+      <div class="filters">
+        <span class="label">筛选：</span>
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="声学">声学</button>
+        <button class="chip" data-filter="材料">材料</button>
+        <button class="chip" data-filter="地质">地质</button>
+        <button class="chip" data-filter="生态">生态</button>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索课题，如：岩芯 / 噪声" aria-label="搜索课题">
+          <button class="go" id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="projectGrid">
+        <article class="card" data-cat="声学" data-key="低噪声 振动 测量 声学">
+          <img src="https://images.unsplash.com/photo-1477378373385-75682d11b2a1?auto=format&fit=crop&w=900&q=70" alt="地下秘密研究所低噪声环境下的振动测量实验" loading="lazy" width="900" height="600">
+          <div class="card-body">
+            <span class="tag">声学</span>
+            <h3>低噪声环境振动测量</h3>
+            <p>对比不同岩层的振动传递特性，建立地下实验设施的噪声基线，为长期观测提供参照。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-count="128">♡ 点赞 <span>128</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="材料" data-key="复合材料 阻尼 层间 材料">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=70" alt="地下秘密研究所复合材料阻尼层测试样本" loading="lazy" width="900" height="600">
+          <div class="card-body">
+            <span class="tag">材料</span>
+            <h3>复合阻尼材料层间测试</h3>
+            <p>在深层实验室的稳定环境下评估复合材料的阻尼性能，减少外部变量对结果的影响。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-count="96">♡ 点赞 <span>96</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="地质" data-key="岩芯 样本 地层 地质">
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=70" alt="地下秘密研究所钻取岩芯样本的地层剖面" loading="lazy" width="900" height="600">
+          <div class="card-body">
+            <span class="tag">地质</span>
+            <h3>岩芯样本分层编录</h3>
+            <p>对采集到的岩芯进行分层编录与物性测试，积累地下实验设施所在区域的地层资料。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-count="154">♡ 点赞 <span>154</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="生态" data-key="微生物 暗环境 生态 培养">
+          <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=900&q=70" alt="地下秘密研究所暗环境下微生物培养观察" loading="lazy" width="900" height="600">
+          <div class="card-body">
+            <span class="tag">生态</span>
+            <h3>暗环境微生物培养观察</h3>
+            <p>研究长期无光条件下的微生物群落变化，为地下生态研究提供基础数据与培养方法。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-count="73">♡ 点赞 <span>73</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="声学" data-key="共振 腔体 频率 声学">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=900&q=70" alt="地下秘密研究所洞室共振腔体的频率测试设备" loading="lazy" width="900" height="600">
+          <div class="card-body">
+            <span class="tag">声学</span>
+            <h3>洞室共振腔体频率测试</h3>
+            <p>测量人工洞室的共振特性，探索天然岩腔与人工结构在低频响应上的差异。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-count="61">♡ 点赞 <span>61</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="材料" data-key="密封 结构 耐久 材料">
+          <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=900&q=70" alt="地下秘密研究所密封结构耐久性测试场景" loading="lazy" width="900" height="600">
+          <div class="card-body">
+            <span class="tag">材料</span>
+            <h3>密封结构耐久性测试</h3>
+            <p>在地下实验设施中模拟长期潮湿与微压变化，检验密封材料与连接结构的耐久表现。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-count="88">♡ 点赞 <span>88</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState" hidden>未找到匹配的地下秘密研究所课题，请调整关键词或筛选条件。</div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section class="section" id="team" style="background:#eaf3f4">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Our Team</span>
+        <h2>科研团队与分工</h2>
+        <p class="lead">地下秘密研究所的团队由声学、材料、地质与数据方向的成员组成，强调跨方向协作与记录留痕。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=900&q=70" alt="地下秘密研究所声学方向负责人照片" loading="lazy" width="900" height="600">
+          <div class="card-body">
+            <span class="tag">声学</span>
+            <h3>沈知远 · 声学方向</h3>
+            <p>负责低噪声测量方案设计与信号处理流程，长期跟进深层实验室的噪声基线工作。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=900&q=70" alt="地下秘密研究所材料方向研究员照片" loading="lazy" width="900" height="600">
+          <div class="card-body">
+            <span class="tag">材料</span>
+            <h3>顾清禾 · 材料方向</h3>
+            <p>专注阻尼与密封材料的性能评估，主导多层复合结构的耐久试验与数据整理。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=70" alt="地下秘密研究所地质方向研究员照片" loading="lazy" width="900" height="600">
+          <div class="card-body">
+            <span class="tag">地质</span>
+            <h3>罗启明 · 地质方向</h3>
+            <p>负责岩芯编录与地层物性测试，为地下实验设施的选址与维护提供地质依据。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="section" id="news">
+    <div class="container split reverse">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1505506874110-6a7a69069a08?auto=format&fit=crop&w=1200&q=70" alt="地下秘密研究所开放探访日的参观者行走在岩层通道中" loading="lazy" width="1200" height="900">
+      </div>
+      <div>
+        <span class="eyebrow">News &amp; Updates</span>
+        <h2>近期动态</h2>
+        <div class="timeline">
+          <div class="timeline-item"><b>2026年12月</b><p>地下秘密研究所新增一层样本低温存储单元，进一步扩展样本分析区容量。</p></div>
+          <div class="timeline-item"><b>2026年10月</b><p>声学屏蔽实验舱完成年度校准，低频测量一致性较上一周期明显提升。</p></div>
+          <div class="timeline-item"><b>2026年8月</b><p>公众探访日首次开放数据观察区，参与者可现场查看可回溯的监测曲线。</p></div>
+          <div class="timeline-item"><b>2026年5月</b><p>神秘科研基地的地质编录工作进入第二阶段，新增两组岩芯样本档案。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visit CTA -->
+  <section class="section" id="visit">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <span class="eyebrow" style="color:#9fd6da">Visit Booking</span>
+          <h2>预约地下秘密研究所探访</h2>
+          <p>探访采取小班制，每次限 12 人，由讲解员带领参观地下实验设施与样本分析区。请提前提交预约信息，我们将通过邮件确认时段。</p>
+        </div>
+        <form class="cta-form" id="visitForm" novalidate>
+          <input type="text" id="visitorName" placeholder="姓名" aria-label="姓名" required>
+          <input type="email" id="visitorEmail" placeholder="邮箱" aria-label="邮箱" required>
+          <select id="visitorSlot" aria-label="探访时段">
+            <option value="">选择探访时段</option>
+            <option value="morning">工作日上午 · 深层实验室</option>
+            <option value="afternoon">工作日下午 · 样本分析区</option>
+            <option value="weekend">周末上午 · 数据观察区</option>
+          </select>
+          <button type="submit">提交预约</button>
+          <div class="form-note" id="formNote" role="status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:#eaf3f4">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题</h2>
+        <p class="lead">关于地下秘密研究所探访、科研与合作的一些常见疑问。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">探访需要任何专业背景吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>不需要。地下秘密研究所的探访以科普为目的，讲解员会用通俗语言介绍深层实验室的工作流程与安全规范，适合对科研感兴趣的一般公众参与。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">地下实验设施内可以拍照吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>数据观察区与样本分析区允许在讲解员许可范围内拍照，声学屏蔽实验舱因测量环境要求限制拍摄。具体区域会在探访开始时说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">能否与科研团队开展合作？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以。我们欢迎在声学、材料、地质与生态方向有明确研究问题的团队联系。请先通过预约表单说明课题方向与所需设施，再由对接成员安排沟通。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">地下深处的安全如何保障？<span class="plus">+</span></button>
+          <div class="faq-a"><p>地下秘密研究所设有独立通风系统、双回路供电与分级门禁，并定期进行应急演练。所有公共参观区域均配备照明与引导标识，探访过程由专人陪同。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>地下秘密研究所</h4>
+        <p>专注于深层实验室与地下实验设施的品牌机构，以严谨的测量与透明的公众探访，让神秘科研基地的工作被理解、被记录。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#intro">关于我们</a>
+        <a href="#facilities">核心设施</a>
+        <a href="#projects">科研项目</a>
+        <a href="#team">科研团队</a>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <a href="#visit">探访预约</a>
+        <a href="#faq">常见问题</a>
+        <a href="#news">动态资讯</a>
+        <a href="#top">回到顶部</a>
+      </div>
+      <div>
+        <h4>联系与关注</h4>
+        <a href="#visit">科研合作咨询</a>
+        <a href="#visit">公众探访申请</a>
+        <a href="#faq">媒体资料索取</a>
+        <a href="#faq">安全规范说明</a>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 地下秘密研究所 · 深层实验室科普平台</span>
+      <span>关键词：地下秘密研究所 · 深层实验室 · 神秘科研基地</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl=document.getElementById('toast'),toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle'),siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+      document.querySelectorAll('.nav a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 项目筛选与搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#projectGrid .card'));
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var emptyState=document.getElementById('emptyState');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var key=(card.getAttribute('data-key')+' '+card.textContent).toLowerCase();
+      var okCat=(currentFilter==='all'||cat===currentFilter);
+      var okKw=(kw===''||key.indexOf(kw)>-1);
+      var show=okCat&&okKw;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyState.hidden=visible!==0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click',function(){
+    applyFilter();
+    toast('已按“'+searchInput.value.trim()+'”筛选课题');
+  });
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();toast('已更新筛选结果');}
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(span.textContent,10);
+      var active=btn.classList.toggle('active');
+      n=active?n+1:n-1;
+      span.textContent=n;
+      btn.firstChild.nodeValue=active?'♥ 已赞 ':'♡ 点赞 ';
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var active=btn.classList.toggle('active');
+      btn.textContent=active?'★ 已收藏':'☆ 收藏';
+      toast(active?'已收藏该课题':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q'),a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var isOpen=item.classList.toggle('open');
+      a.style.maxHeight=isOpen?a.scrollHeight+'px':'0px';
+      q.setAttribute('aria-expanded',isOpen?'true':'false');
+    });
+    q.setAttribute('aria-expanded','false');
+  });
+
+  /* 预约表单 */
+  var form=document.getElementById('visitForm'),note=document.getElementById('formNote');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('visitorName').value.trim();
+    var email=document.getElementById('visitorEmail').value.trim();
+    var slot=document.getElementById('visitorSlot').value;
+    if(!name){note.textContent='请填写姓名。';note.style.color='#ffd58a';return;}
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){note.textContent='请填写有效的邮箱地址。';note.style.color='#ffd58a';return;}
+    if(!slot){note.textContent='请选择探访时段。';note.style.color='#ffd58a';return;}
+    note.textContent='预约信息已提交，'+name+'，我们会在两个工作日内通过邮件确认时段。';
+    note.style.color='#b6e8c8';
+    form.reset();
+    toast('探访预约已提交');
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
